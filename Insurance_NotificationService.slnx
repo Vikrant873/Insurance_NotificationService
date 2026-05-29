@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Insurance_NotificationService.Application/Insurance_NotificationService.Application.csproj" />
+  <Project Path="Insurance_NotificationService.Domain/Insurance_NotificationService.Domain.csproj" />
+  <Project Path="Insurance_NotificationService.Infrastructure/Insurance_NotificationService.Infrastructure.csproj" />
+  <Project Path="Insurance_NotificationService/Insurance_NotificationService.csproj" />
+</Solution>

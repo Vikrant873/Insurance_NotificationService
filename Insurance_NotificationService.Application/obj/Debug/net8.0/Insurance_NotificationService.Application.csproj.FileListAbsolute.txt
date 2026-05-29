@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\bin\Debug\net8.0\Insurance_NotificationService.Application.deps.json
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\bin\Debug\net8.0\Insurance_NotificationService.Application.runtimeconfig.json
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\bin\Debug\net8.0\Insurance_NotificationService.Application.dll
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\bin\Debug\net8.0\Insurance_NotificationService.Application.pdb
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.dll
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\refint\Insurance_NotificationService.Application.dll
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.pdb
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\ref\Insurance_NotificationService.Application.dll
+C:\Users\Admin\Desktop\Insurance_NotificationService\Insurance_NotificationService.Application\obj\Debug\net8.0\Insurance_NotificationService.Application.sourcelink.json
