@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Insurance_NotificationService.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed8257500509fc4efaae0534f6628b8bbd96697a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d17023ae2c8415bfb8fd92e3b12b5a72668e53ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Insurance_NotificationService.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Insurance_NotificationService.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

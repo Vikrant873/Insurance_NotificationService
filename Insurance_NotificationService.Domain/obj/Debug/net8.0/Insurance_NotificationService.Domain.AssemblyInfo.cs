@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Insurance_NotificationService.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0ae6d428dc320e286d3cc2b39504f67d1bc1ba1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d17023ae2c8415bfb8fd92e3b12b5a72668e53ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Insurance_NotificationService.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Insurance_NotificationService.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
